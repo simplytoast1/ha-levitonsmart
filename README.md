@@ -39,6 +39,7 @@ Home Assistant 2024.11 or newer.
 ### Switches
 - D215O - Outdoor Switch
 - D215S - Switch
+- D315S - 3rd Gen Switch
 - D2SCS - Scene Controller Switch
 - DW15S - 15A Switch
 
