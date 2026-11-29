@@ -52,6 +52,7 @@ MODELS_OUTLET = [
 MODELS_SWITCH = [
     "D215O",  # Outdoor Switch
     "D215S",  # Switch
+    "D315S",  # 3rd Gen Switch
     "D2SCS",  # Scene Controller Switch
     "DW15S",  # 15A Switch
 ]
