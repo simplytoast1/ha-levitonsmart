@@ -54,6 +54,7 @@ MODELS_SWITCH = [
     "D215S",  # Switch
     "D2SCS",  # Scene Controller Switch
     "DW15S",  # 15A Switch
+    "D315S",  # Smart Wi-Fi 3rd gen / Matter Switch
 ]
 
 # All dimmable models (support brightness control)
